@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Opportunités IA en ligne en Côte d’Ivoire</title>
+  <meta name="description" content="Découvrez les opportunités de tâches IA en ligne pour les personnes de 25 ans et plus en Côte d’Ivoire. Contactez-nous via WhatsApp." />
+  <style>
+    :root {
+      --green: #0b6b3a;
+      --green-dark: #074d29;
+      --green-light: #e8f6ee;
+      --orange: #f58220;
+      --orange-dark: #d96b10;
+      --text: #173225;
+      --muted: #557064;
+      --white: #ffffff;
+      --shadow: 0 14px 35px rgba(11, 107, 58, 0.14);
+      --radius: 22px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: #f4faf6;
+      line-height: 1.55;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #dcece3;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--green-dark);
+      font-weight: 800;
+    }
+
+    .logo-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #0b6b3a, #14a05a);
+      color: white;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .nav-links a {
+      color: var(--green-dark);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      border: 0;
+      cursor: pointer;
+      border-radius: 999px;
+      padding: 15px 25px;
+      font-size: 17px;
+      font-weight: 800;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: white;
+      box-shadow: 0 10px 22px rgba(11, 107, 58, 0.25);
+    }
+
+    .btn-orange {
+      background: linear-gradient(135deg, #ff9b38, var(--orange));
+      color: white;
+      box-shadow: 0 12px 26px rgba(245, 130, 32, 0.3);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 58px 0 70px;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,.94), rgba(232,246,238,.9)),
+        url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 46px;
+      align-items: center;
+    }
+
+    .hero-image {
+      position: relative;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      min-height: 430px;
+      background: #d9efe3;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .flag {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      width: 118px;
+      height: 78px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,.18);
+      display: flex;
+    }
+
+    .flag span {
+      flex: 1;
+    }
+
+    .flag .orange { background: #f77f00; }
+    .flag .white { background: #fff; }
+    .flag .green { background: #009e60; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green-light);
+      color: var(--green-dark);
+      border: 1px solid #c9e8d7;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.08;
+      letter-spacing: -1.5px;
+      color: var(--green-dark);
+      margin-bottom: 18px;
+    }
+
+    h1 .orange-text {
+      color: var(--orange);
+    }
+
+    .hero-sub {
+      font-size: clamp(17px, 2vw, 21px);
+      color: #315143;
+      max-width: 650px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .hero-points {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .mini-card {
+      background: rgba(255,255,255,.9);
+      border: 1px solid #d9ece2;
+      border-radius: 18px;
+      padding: 16px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      box-shadow: 0 8px 20px rgba(11,107,58,.08);
+    }
+
+    .mini-icon {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      border-radius: 13px;
+      background: var(--green-light);
+      display: grid;
+      place-items: center;
+      font-size: 21px;
+    }
+
+    .mini-card strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 3px;
+    }
+
+    .mini-card span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 42px;
+    }
+
+    .section-title h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      color: var(--green-dark);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .info-card {
+      background: white;
+      border: 1px solid #dcece3;
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 12px 28px rgba(15, 65, 42, 0.08);
+    }
+
+    .info-card h3 {
+      color: var(--green-dark);
+      font-size: 22px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+
+    .check-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      color: #29483a;
+      font-size: 16px;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: white;
+      background: var(--green);
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 900;
+      flex: 0 0 24px;
+      margin-top: 1px;
+    }
+
+    .conditions {
+      text-align: center;
+    }
+
+    .conditions .big-number {
+      font-size: 44px;
+      font-weight: 900;
+      color: var(--green-dark);
+      margin: 12px 0 8px;
+    }
+
+    .faq {
+      max-width: 850px;
+      margin: 0 auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    details {
+      background: white;
+      border: 1px solid #dcece3;
+      border-radius: 18px;
+      padding: 20px 22px;
+      box-shadow: 0 8px 22px rgba(15,65,42,.06);
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 800;
+      color: var(--green-dark);
+      font-size: 17px;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details p {
+      margin-top: 12px;
+      color: var(--muted);
+    }
+
+    .cta-band {
+      margin: 30px 0 70px;
+      background: linear-gradient(135deg, var(--green-dark), #148a4d);
+      color: white;
+      border-radius: 30px;
+      padding: 48px 34px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .cta-band h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      margin-bottom: 14px;
+    }
+
+    .cta-band p {
+      max-width: 720px;
+      margin: 0 auto 28px;
+      color: #dff5e8;
+      font-size: 18px;
+    }
+
+    .disclaimer {
+      max-width: 900px;
+      margin: 0 auto 40px;
+      color: #6a7f74;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    footer {
+      border-top: 1px solid #dcece3;
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 50;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #25d366;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 12px 28px rgba(37, 211, 102, .4);
+      color: white;
+      font-size: 30px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-image {
+        min-height: 320px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .hero {
+        padding: 38px 0 50px;
+      }
+
+      .hero-points {
+        grid-template-columns: 1fr;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .cta-band {
+        padding: 38px 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#accueil">
+        <div class="logo-box">AI</div>
+        <div>
+          Côte d’Ivoire
+          <small>Opportunités IA en ligne</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="#accueil">Accueil</a>
+        <a href="#avantages">Avantages</a>
+        <a href="#conditions">Conditions</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn-green" href="https://d.salesmartly.com/f11rqpc" target="_blank" rel="noopener">
+        Postuler maintenant
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-image">
+          <div class="flag" aria-label="Drapeau de la Côte d’Ivoire">
+            <span class="orange"></span>
+            <span class="white"></span>
+            <span class="green"></span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1000&q=80" alt="Femme utilisant un téléphone mobile" />
+        </div>
+
+        <div>
+          <div class="eyebrow">🇨🇮 Côte d’Ivoire · Formation et tâches IA</div>
+          <h1>
+            Découvrez les opportunités IA en ligne
+            <span class="orange-text">en Côte d’Ivoire !</span>
+          </h1>
+          <p class="hero-sub">
+            Vous avez plus de 25 ans, un téléphone mobile et vous souhaitez en savoir plus sur les tâches liées à l’IA ? Cliquez sur le bouton pour recevoir les informations et vérifier les conditions disponibles.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-orange" href="https://d.salesmartly.com/f11rqpc" target="_blank" rel="noopener">
+              Contacter sur WhatsApp →
+            </a>
+            <a class="btn btn-green" href="#conditions">Voir les conditions</a>
+          </div>
+
+          <div class="hero-points">
+            <div class="mini-card">
+              <div class="mini-icon">📱</div>
+              <div>
+                <strong>Un téléphone suffit</strong>
+                <span>Pour recevoir les informations et suivre les étapes de vérification.</span>
+              </div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-icon">🎓</div>
+              <div>
+                <strong>Formation et accompagnement</strong>
+                <span>Les détails du programme et des tâches sont communiqués après contact.</span>
+              </div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-icon">🌍</div>
+              <div>
+                <strong>Français recommandé</strong>
+                <span>Une bonne compréhension du français facilite les échanges.</span>
+              </div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-icon">👥</div>
+              <div>
+                <strong>25 ans et plus</strong>
+                <span>Public cible : personnes résidant en Côte d’Ivoire.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="avantages">
+      <div class="container">
+        <div class="section-title">
+          <h2>Pourquoi nous rejoindre ?</h2>
+          <p>Une présentation claire du programme, des conditions et des prochaines étapes.</p>
+        </div>
+
+        <div class="cards">
+          <article class="info-card">
+            <h3>⭐ Avantages</h3>
+            <ul class="check-list">
+              <li>Activité en ligne depuis chez vous, selon les disponibilités.</li>
+              <li>Informations sur les tâches IA, les compétences demandées et le déroulement.</li>
+              <li>Accompagnement et support pour les questions de base.</li>
+              <li>Ouvert aux résidents de Côte d’Ivoire âgés de 25 ans et plus.</li>
+            </ul>
+          </article>
+
+          <article class="info-card conditions" id="conditions">
+            <h3>👥 Conditions</h3>
+            <div class="big-number">25 ans +</div>
+            <p>
+              Parler français, disposer d’un téléphone mobile et d’une connexion Internet.
+              Les critères exacts, les tâches et les éventuels frais sont confirmés avant toute inscription.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>🏆 Prochaine étape</h3>
+            <ul class="check-list">
+              <li>Cliquez sur le bouton WhatsApp.</li>
+              <li>Recevez les informations du programme.</li>
+              <li>Vérifiez les conditions et les étapes d’inscription.</li>
+              <li>Confirmez votre participation uniquement si vous acceptez les modalités.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" style="padding-top: 20px;">
+      <div class="container">
+        <div class="section-title">
+          <h2>Questions fréquentes</h2>
+          <p>Les réponses importantes avant de contacter l’équipe.</p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Faut-il payer des frais pour s’inscrire ?</summary>
+            <p>
+              Aucun paiement ne doit être effectué avant d’avoir reçu une explication complète des conditions.
+              Si des frais sont prévus, ils doivent être clairement indiqués et justifiés.
+            </p>
+          </details>
+
+          <details>
+            <summary>Quel type de tâches IA est proposé ?</summary>
+            <p>
+              Les tâches peuvent inclure la vérification de textes, la classification de contenus,
+              la transcription, la correction ou d’autres activités liées à l’entraînement et à l’évaluation de l’IA.
+              Le type exact de mission est confirmé après vérification du profil.
+            </p>
+          </details>
+
+          <details>
+            <summary>Le revenu est-il garanti ?</summary>
+            <p>
+              Non. Les résultats dépendent des tâches disponibles, du temps consacré, des compétences,
+              de la qualité du travail et des règles du programme. Aucun revenu fixe ou rapide ne peut être garanti.
+            </p>
+          </details>
+
+          <details>
+            <summary>Comment recevoir les informations ?</summary>
+            <p>
+              Cliquez sur le bouton WhatsApp. Vous serez redirigé vers la page de contact du programme.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="contact">
+      <div class="cta-band">
+        <h2>Commencez aujourd’hui</h2>
+        <p>
+          Cliquez sur le bouton pour recevoir les détails du programme et vérifier si votre profil correspond aux conditions.
+        </p>
+        <a class="btn btn-orange" href="https://d.salesmartly.com/f11rqpc" target="_blank" rel="noopener">
+          Je m’inscris sur WhatsApp →
+        </a>
+      </div>
+
+      <p class="disclaimer">
+        Avertissement : Cette page présente une information générale. Les conditions, missions, rémunérations et modalités doivent être confirmées directement auprès du responsable du programme. Aucun revenu, emploi ou résultat financier n’est garanti.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Opportunités IA en ligne · Côte d’Ivoire<br />
+      Contact WhatsApp : https://d.salesmartly.com/f11rqpc
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://d.salesmartly.com/f11rqpc" target="_blank" rel="noopener" aria-label="Contacter sur WhatsApp">
+    ☎
+  </a>
+</body>
+</html>
